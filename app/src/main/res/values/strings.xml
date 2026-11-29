@@ -1,0 +1,52 @@
+<resources>
+    <string name="app_name">Quiet Gallery</string>
+    <string name="app_title_display">THE QUIET GALLERY</string>
+    <string name="app_tagline">A little garden for everything words cannot hold.</string>
+
+    <!-- Intro -->
+    <string name="enter_garden">Enter the Garden</string>
+    <string name="skip_intro">Skip Intro</string>
+
+    <!-- Destinations -->
+    <string name="dest_living_garden">The Living Garden</string>
+    <string name="dest_memory_tree">The Memory Tree</string>
+    <string name="dest_gratitude_garden">The Garden of Gratitude</string>
+    <string name="dest_letter_pavilion">The Letter Pavilion</string>
+    <string name="dest_reflection_pond">The Reflection Pond</string>
+    <string name="dest_peace_garden">The Garden of Peace</string>
+    <string name="dest_settings">Sanctuary Settings</string>
+    <string name="return_to_garden">Garden</string>
+
+    <!-- Quotes & Empty States -->
+    <string name="quote_memory_tree">Some moments remain meaningful because they taught us something.</string>
+    <string name="quote_gratitude">Gratitude can exist without expectations.</string>
+    <string name="quote_letter_pavilion">Some words are meant to be written, not necessarily sent.</string>
+    <string name="quote_reflection_pond">Understanding yourself is also a form of growth.</string>
+    <string name="quote_peace_garden">Not everything meaningful needs to be held onto.</string>
+
+    <!-- Reflective Questions -->
+    <string name="reflection_q1">What could I have handled differently?</string>
+    <string name="reflection_q2">Did I respect the other person\'s feelings?</string>
+    <string name="reflection_q3">What did this experience teach me?</string>
+    <string name="reflection_q4">How can I become a better friend?</string>
+    <string name="reflection_q5">Can I accept an outcome without demanding another?</string>
+
+    <!-- Quiet Companion -->
+    <string name="quiet_companion_title">Quiet Companion</string>
+    <string name="quiet_companion_subtitle">A calm, optional space to refine private thoughts.</string>
+    <string name="quiet_companion_offline_hint">Works offline too — Quiet Companion connects only when you invite it.</string>
+
+    <!-- Actions -->
+    <string name="action_plant_flower">Plant a Flower</string>
+    <string name="action_let_it_float">Let It Float</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_close">Close</string>
+
+    <!-- Privacy & Settings -->
+    <string name="privacy_title">Privacy &amp; Sanctuary Promise</string>
+    <string name="privacy_body">Your memories, gratitude notes, unsent letters, and reflections are stored exclusively on this device in a private local database. The Quiet Gallery performs no automatic uploads, no analytics tracking, no advertising, and requests no location, contacts, or storage permissions. Optional Quiet Companion assistance is only contacted when you explicitly ask for reflection help while online.</string>
+    <string name="about_body">The Quiet Gallery — The Garden Edition is a quiet sanctuary for reflection, emotional maturity, gratitude, and gentle letting go.</string>
+</resources>

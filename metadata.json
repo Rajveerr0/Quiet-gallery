@@ -1,0 +1,6 @@
+{
+  "name": "Quiet Gallery",
+  "description": "A little garden for everything words cannot hold.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
